@@ -1,7 +1,7 @@
 {
   "version": "0.1.0-beta",
   "status": "unpublished beta candidate",
-  "bytes": 168718,
-  "sha256": "ee72842186a6405cc7f5fcb2c564b47e3d6524d0295a325d535d07e347ccb408",
+  "bytes": 135950,
+  "sha256": "c831e5d2f3f9218b2e527cf3544f4eb2b6c2a02284ac3de5713ac035f5543c46",
   "package": "com.bitzy.launcher"
 }
